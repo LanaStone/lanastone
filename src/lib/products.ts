@@ -44,6 +44,7 @@ import necklaceRoseQuartzHeart from "@/assets/product-necklace-rose-quartz-heart
 import necklaceObsidianCrystal from "@/assets/product-necklace-obsidian-crystal.jpg";
 import necklaceHematiteCrystalRose from "@/assets/product-necklace-hematite-crystal-rose.jpg";
 import necklaceHematiteCrystalHeart from "@/assets/product-necklace-hematite-crystal-heart.jpg";
+import necklaceHematiteGoldHeart from "@/assets/product-necklace-hematite-gold-heart.jpg";
 import necklaceHematitePearlRose from "@/assets/product-necklace-hematite-pearl-rose.jpg";
 import necklaceHematiteCrystalAgate from "@/assets/product-necklace-hematite-crystal-agate.jpg";
 import necklaceHematiteCrystalAgateHeart from "@/assets/product-necklace-hematite-crystal-agate-heart.jpg";
@@ -494,6 +495,16 @@ export const products: Product[] = [
     size: "длина по запросу",
     price: "1 900 ₽",
     image: necklaceHematiteCrystalHeart,
+  },
+  {
+    id: "nk-hematite-gold-heart",
+    category: "necklaces",
+    name: "Гематит · колье с золотым сердцем",
+    mood: "Неровный блеск гематита и тёплое золотое сердце — сдержанное колье с характером",
+    materials: "натуральный гематит, подвеска-сердце и замок с золотистым покрытием",
+    size: "длина по запросу",
+    price: "1 600 ₽",
+    image: necklaceHematiteGoldHeart,
   },
   {
     id: "nk-obsidian-rock-crystal",
