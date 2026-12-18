@@ -45,6 +45,7 @@ import necklaceObsidianCrystal from "@/assets/product-necklace-obsidian-crystal.
 import necklaceHematiteCrystalRose from "@/assets/product-necklace-hematite-crystal-rose.jpg";
 import necklaceHematitePearlRose from "@/assets/product-necklace-hematite-pearl-rose.jpg";
 import necklaceHematiteCrystalAgate from "@/assets/product-necklace-hematite-crystal-agate.jpg";
+import necklaceHematiteCrystalAgateHeart from "@/assets/product-necklace-hematite-crystal-agate-heart.jpg";
 import necklaceHematitePearlHeartNew from "@/assets/product-necklace-hematite-pearl-heart.jpg";
 import braceletHematiteRoseBud from "@/assets/product-bracelet-hematite-rose-bud.png.asset.json";
 import braceletHematitePearlRoseQuartz from "@/assets/product-bracelet-hematite-pearl-rose-quartz.png.asset.json";
@@ -546,6 +547,16 @@ export const products: Product[] = [
     size: "длина по запросу",
     price: "2 500 ₽",
     image: necklaceHematiteCrystalAgate,
+  },
+  {
+    id: "nk-hematite-crystal-agate-heart",
+    category: "necklaces",
+    name: "Гематит, хрусталь и чёрный агат · колье с чёрным сердцем",
+    mood: "Прозрачные грани хрусталя, графичные сердца чёрного агата и холодный блеск гематита — акцент, который держит взгляд",
+    materials: "натуральный гематит, горный хрусталь, чёрный агат, подвеска-сердце, магнитный замок",
+    size: "длина по запросу",
+    price: "2 500 ₽",
+    image: necklaceHematiteCrystalAgateHeart,
   },
   {
     id: "nk-pearl-flower",
