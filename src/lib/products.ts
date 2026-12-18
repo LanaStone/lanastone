@@ -45,6 +45,7 @@ import necklaceObsidianCrystal from "@/assets/product-necklace-obsidian-crystal.
 import necklaceHematiteCrystalRose from "@/assets/product-necklace-hematite-crystal-rose.jpg";
 import necklaceHematiteCrystalHeart from "@/assets/product-necklace-hematite-crystal-heart.jpg";
 import necklaceHematiteGoldHeart from "@/assets/product-necklace-hematite-gold-heart.jpg";
+import necklaceHematiteCrystalChains from "@/assets/product-necklace-hematite-crystal-chains.jpg";
 import necklaceHematitePearlRose from "@/assets/product-necklace-hematite-pearl-rose.jpg";
 import necklaceHematiteCrystalAgate from "@/assets/product-necklace-hematite-crystal-agate.jpg";
 import necklaceHematiteCrystalAgateHeart from "@/assets/product-necklace-hematite-crystal-agate-heart.jpg";
@@ -495,6 +496,16 @@ export const products: Product[] = [
     size: "длина по запросу",
     price: "1 900 ₽",
     image: necklaceHematiteCrystalHeart,
+  },
+  {
+    id: "nk-hematite-crystal-chains",
+    category: "necklaces",
+    name: "Гематит и горный хрусталь · колье с сердцем и цепочками",
+    mood: "Холодный блеск гематита, прозрачные сколы хрусталя и маленькое серебряное сердце — с тонкими цепочками",
+    materials: "натуральный гематит, горный хрусталь, подвеска-сердце, цепочки",
+    size: "длина 45 см",
+    price: "2 600 ₽",
+    image: necklaceHematiteCrystalChains,
   },
   {
     id: "nk-hematite-gold-heart",
